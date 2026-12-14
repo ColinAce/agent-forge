@@ -48,7 +48,7 @@
 
 ## 说明、进度与数据
 
-总知识地图和进度以 Obsidian 两份文档为入口，链接见 [docs/learning](docs/learning/README.md)。具体实验说明就近保存，跨实验结论放 `docs/learning/`；平台功能配套概述、原理、参数、差异、样例与证据放 `docs/features/`，随功能版本发布。
+知识地图、进度与完整课程资料统一在Obsidian的AI全流程学习目录维护，链接见 [docs/learning](docs/learning/README.md)，不在仓库重复保存理论正文。代码以Jupyter逐格引导和详细注释组织，具体运行说明就近保存。平台功能实际建设时，将概述、原理、参数和真实样例接入平台内容发布流程；未建功能的原理草稿仍放Obsidian。
 
 形成可复用能力时提醒最小平台建设、执行位置和验收。最终面试应用复用平台，领域覆盖 Java、Python、并发、数据库、网络、系统设计、Agent/RAG 等。
 

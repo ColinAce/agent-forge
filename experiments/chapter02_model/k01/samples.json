@@ -1,0 +1,17 @@
+[
+  {
+    "id": "java_qa", "prompt": "请解释 Java 的线程池，回答不超过200字。",
+    "intent": "knowledge_qa", "entities": [["Java", "technology"]],
+    "constraints": ["不超过200字"], "needs_clarification": false
+  },
+  {
+    "id": "resume", "prompt": "帮我优化简历，保留已有事实。",
+    "intent": "resume_optimize", "entities": [],
+    "constraints": ["保留已有事实"], "needs_clarification": false
+  },
+  {
+    "id": "ambiguous", "prompt": "帮我处理一下。",
+    "intent": "unknown", "entities": [],
+    "constraints": [], "needs_clarification": true
+  }
+]

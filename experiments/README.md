@@ -10,4 +10,6 @@
 
 未来按主题增加实验，README 标注 K 编号、目标/原理、依赖、执行位置、运行步骤、样例/结果、限制和平台集成状态。章节编号与 K 编号独立。
 
+新课程优先Jupyter逐步学习，每格注释清楚目标、关键操作、观察与练习；完整理论放Obsidian，README只保留运行和资料入口。K01从 [00_environment.ipynb](chapter02_model/k01/00_environment.ipynb) 开始，11本Notebook可独立重启内核运行。
+
 Notebook 保留原内容/输出；工作目录使用对应章节目录，根 `.env` 由 dotenv 向上查找。形成公共能力后逐步接平台 Adapter、配置/选择、说明页和真实验证，不把实验当成已完成平台功能。
